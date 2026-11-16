@@ -94,7 +94,7 @@ export default function Navbar() {
               href="/#bundles"
               className="hover:text-gold transition-colors duration-200 relative group py-1"
             >
-              Special Offers
+              Bundles & Sets
               <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full"></span>
             </Link>
             <Link
@@ -200,7 +200,7 @@ export default function Navbar() {
               onClick={() => setMobileMenuOpen(false)}
               className="block text-xs uppercase tracking-widest text-zinc-300 hover:text-gold py-2.5 border-b border-zinc-900"
             >
-              Special Bundles & Offers
+              Bundles & Sets
             </Link>
             <Link
               href="/about"
