@@ -26,7 +26,7 @@ export const PRODUCTS: Product[] = [
     season: "All Season Signature",
     longevity: "6 to 8 Hours",
     projection: "Beast Mode (6+ ft)",
-    concentration: "Extrait De Parfum (35% Oil)",
+    concentration: "Extrait De Parfum (25% Oil)",
   },
   {
     id: "aqua-tide",
@@ -80,7 +80,7 @@ export const PRODUCTS: Product[] = [
     season: "Evening & Winter",
     longevity: "6 to 8 Hours",
     projection: "Heavy Trail (5+ ft)",
-    concentration: "Extrait De Parfum (35% Oil)",
+    concentration: "Extrait De Parfum (25% Oil)",
   },
   {
     id: "silk-oud",
@@ -107,7 +107,7 @@ export const PRODUCTS: Product[] = [
     season: "Autumn & Winter",
     longevity: "6 to 8 Hours",
     projection: "Intense (5 ft)",
-    concentration: "Eau De Parfum (30% Oil)",
+    concentration: "Eau De Parfum (25% Oil)",
   },
   {
     id: "shadow-lust",
@@ -188,7 +188,7 @@ export const PRODUCTS: Product[] = [
     season: "Festive & Evening",
     longevity: "6 to 8 Hours",
     projection: "Sultanic (5+ ft)",
-    concentration: "Extrait De Parfum (35% Oil)",
+    concentration: "Extrait De Parfum (25% Oil)",
   },
   {
     id: "signature",
@@ -323,7 +323,7 @@ export const PRODUCTS: Product[] = [
     season: "Open Road & All Season",
     longevity: "6 to 8 Hours",
     projection: "Roaring Sillage (6 ft)",
-    concentration: "Extrait De Parfum (35% Oil)",
+    concentration: "Extrait De Parfum (25% Oil)",
   },
   {
     id: "rush-7",
@@ -412,7 +412,7 @@ export const SPECIAL_BUNDLES: SpecialBundle[] = [
     description: "Can't decide? Experience 4 iconic masterworks (Titan Aura, Midnight Oud, Aqua Tide, Asphalt) in travel spray atomizers.",
     features: [
       "4x 8ml Luxury Atomizers (32ml Total)",
-      "Includes ₹200 Coupon for Full Bottle",
+      "Includes ₹100 Coupon for Full Bottle",
       "Ideal for Gifting & Travel Kits",
       "Detailed Olfactory Note Cards",
     ],

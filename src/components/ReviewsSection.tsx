@@ -38,7 +38,7 @@ const REVIEWS = [
     rating: 5,
     date: "5 days ago",
     content:
-      "The Discovery Set arrived in just 2 days via Shiprocket! Packaging is ultra-luxurious, and testing 4 fragrances with the ₹200 voucher made it a no-brainer. Midnight Oud and Asphalt are absolute stunners.",
+      "The Discovery Set arrived in just 2 days via Shiprocket! Packaging is ultra-luxurious, and testing 4 fragrances with the ₹100 voucher made it a no-brainer. Midnight Oud and Asphalt are absolute stunners.",
   },
 ];
 

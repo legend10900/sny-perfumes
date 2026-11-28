@@ -92,7 +92,7 @@ export default function Hero() {
                   <Award className="w-4 h-4" />
                 </div>
                 <div className="text-xs font-semibold text-white tracking-wide">French Oils</div>
-                <div className="text-[11px] text-zinc-400 mt-0.5">35% Extrait Oil</div>
+                <div className="text-[11px] text-zinc-400 mt-0.5">25% Extrait Oil</div>
               </div>
 
               <div className="bg-zinc-950/80 border border-zinc-800/80 hover:border-gold/50 p-3.5 rounded-xl transition-all duration-300 text-left group">

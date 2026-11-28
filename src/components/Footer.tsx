@@ -28,7 +28,7 @@ export default function Footer() {
               <div>👑 Inspired by Luxury</div>
             </div>
             <p className="text-xs text-zinc-400 max-w-sm leading-relaxed font-light">
-              Crafted in <strong>Surat, Gujarat</strong> using authentic French perfume oils at high concentrations (25% - 35% Extrait De Parfum). Beast-mode longevity and room-commanding sillage delivered across India.
+              Crafted in <strong>Surat, Gujarat</strong> using authentic French perfume oils at 25% Extrait De Parfum concentration. Beast-mode longevity and room-commanding sillage delivered across India.
             </p>
 
             {/* Instagram Link Badge */}

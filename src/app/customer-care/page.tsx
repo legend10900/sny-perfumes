@@ -145,7 +145,7 @@ export default function CustomerCarePage() {
         <div className="mt-16 p-8 rounded-3xl bg-zinc-950 border border-zinc-800 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
           <div className="space-y-1">
             <div className="text-sm font-semibold text-white">Premium French Oils</div>
-            <div className="text-xs text-zinc-400 font-light">35% Extrait De Parfum formulation</div>
+            <div className="text-xs text-zinc-400 font-light">25% Extrait De Parfum formulation</div>
           </div>
           <div className="space-y-1 border-y md:border-y-0 md:border-x border-zinc-800 py-3 md:py-0">
             <div className="text-sm font-semibold text-white">Crafted in Surat, Gujarat</div>

@@ -61,7 +61,7 @@ export default function ProductGrid() {
             Curated For The <span className="gold-gradient-text italic">Extraordinary.</span>
           </h2>
           <p className="text-sm sm:text-base text-zinc-400 font-light">
-            Formulated with 25-35% pure French perfume oil concentration. No fillers. Just lingering, beast-mode projection that commands attention.
+            Formulated with 25% pure French perfume oil concentration. No fillers. Just lingering, beast-mode projection that commands attention.
           </p>
         </div>
 

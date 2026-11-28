@@ -104,7 +104,7 @@ export default function BundlesSection() {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Check className="w-4 h-4 text-gold flex-shrink-0" />
-                  <span>French Oil Formulation (35% Extrait)</span>
+                  <span>French Oil Formulation (25% Extrait)</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Check className="w-4 h-4 text-gold flex-shrink-0" />
@@ -192,7 +192,7 @@ export default function BundlesSection() {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Check className="w-4 h-4 text-gold flex-shrink-0" />
-                  <span>French Oil Formulation (35% Extrait)</span>
+                  <span>French Oil Formulation (25% Extrait)</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Check className="w-4 h-4 text-gold flex-shrink-0" />
@@ -240,7 +240,7 @@ export default function BundlesSection() {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Check className="w-4 h-4 text-gold flex-shrink-0" />
-                  <span>Includes ₹200 Cashback Voucher</span>
+                  <span>Includes ₹100 Cashback Voucher</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Check className="w-4 h-4 text-gold flex-shrink-0" />

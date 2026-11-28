@@ -154,7 +154,7 @@ export default function VideoReels() {
                 Infused with French oils for a room-commanding presence that stays with you through dawn and dusk.
               </p>
               <div className="flex items-center gap-2 mt-2 pt-2 border-t border-zinc-800 text-[10px] text-zinc-400">
-                <span className="text-gold font-medium">35% Extrait Oil</span>
+                <span className="text-gold font-medium">25% Extrait Oil</span>
                 <span>•</span>
                 <span>14h Longevity</span>
                 <span>•</span>

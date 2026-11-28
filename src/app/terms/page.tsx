@@ -48,7 +48,7 @@ export default function TermsPage() {
             </h2>
           </div>
           <p>
-            All fragrances sold by <strong>SNY Perfumes</strong> are proprietary formulas manufactured using imported French perfume oils at high concentrations (25% to 35% Extrait De Parfum). Any reference to trademarked designer or niche names (such as Creed Aventus, Davidoff Cool Water, Azzaro Most Wanted, Harley Davidson, Swiss Arabian, Kayali, Bleu de Chanel, or Gucci Flora) is made strictly for <strong>comparative olfactory guidance</strong> to help customers understand the aroma family and profile of our original formulations.
+            All fragrances sold by <strong>SNY Perfumes</strong> are proprietary formulas manufactured using imported French perfume oils at 25% Extrait De Parfum concentration. Any reference to trademarked designer or niche names (such as Creed Aventus, Davidoff Cool Water, Azzaro Most Wanted, Harley Davidson, Swiss Arabian, Kayali, Bleu de Chanel, or Gucci Flora) is made strictly for <strong>comparative olfactory guidance</strong> to help customers understand the aroma family and profile of our original formulations.
           </p>
           <p>
             SNY Perfumes is not affiliated with, sponsored by, or associated with these trademark holders. All trademarks remain the property of their respective owners.
